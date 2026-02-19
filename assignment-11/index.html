@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Registration form</title>
+        <link rel="stylesheet" href="./css/index.css">
+    </head>
+    <style>
+
+        .clg-form{
+
+            background-color: whitesmoke;
+            height: 750px;
+            width: 400px;
+            border: 1px solid black;
+            border-radius: 10px;
+        }
+        .register h2{
+            width: 600px;
+            border-radius: 10px;
+            border: 1px solid black;
+        }
+
+    </style>
+    <body>
+        <div class="register">
+            <h2 class="heading" style="background-color:lightgoldenrodyellow;">REGISTRATION FORM OF COLLEGE ADDIMITION</h2>
+
+            <form class="clg-form">
+                <label for="enterName">Enter Your Name:</label>
+                <input type="text" id="enterName" placeholder="Enter name" required />
+                <br><br><br>
+
+                <label for="enterPass">Enter Your Password:</label>
+                <input type="password" id="enterPass" placeholder="Enter Password" required/>
+                <br><br><br>
+
+                <label for="enterEmail">Enter Your Email:</label>
+                <input type="email" id="enterEmail" placeholder="Enter email" required/>
+                <br><br><br>
+
+                <label for="enterAddress">Enter Your Address:</label>
+                <input type="text" id="enterAddress" placeholder="Enter Address" required/>
+                <br><br><br>
+
+                <label for="enterPhone">Enter Your Contact number:</label>
+                <input type="text" id="enterPhone" placeholder="Enter Contact no" required/>
+                <br><br><br>
+
+                <label>Enter Your DOB:</label>
+                Date: <input type="date"/>
+                <br><br><br>
+
+                <label for="enterAge">Enter your age:</label>
+                <input type="number" id="enterAge" placeholder="Enter age" required/>
+                <br><br><br>
+
+                <label for="courses">Enter your course:</label><br>
+                <select id="course">
+                    <option>Choose Course</option>
+                    <option>IT</option>
+                    <option>CS</option>
+                    <option>AI&ML</option>
+                    <option>Mechanical</option>
+                </select>
+                <br><br><br>
+
+                <label>Enter Your College name:</label><br>
+                <input list="techOptions" placeholder="Enter college"/>
+                <datalist id="techOptions">
+                    <option>SVIT,chincholi Nashik</option>
+                    <option>pravara loni</option>
+                    <option>K.K. Wagh Institute of Engineering Education & Research, Nashik</option>
+                    <option>N.D.M.V.P. Samaj's Karmaveer Adv. Baburao Ganpatrao Thakare College of Engineering</option>
+                    <option>College of Engineering, Pune (COEP)</option>
+                    <option>Government College of Engineering & Research, Avasari Khurd</option>
+                    <option>Pimpri Chinchwad College of Engineering (PCCOE)</option>
+                    <option>Pune Institute of Computer Technology (PICT)</option>
+                    <option>Bharati Vidyapeeth's College of Engineering (BVCOE), Pune</option>
+                </datalist>
+                <br><br><br>
+
+                <label>Choose Gender</label><br>
+                <input type="radio" name="gender" id="male">
+                <label for="male">Male</label><br>
+                <input type="radio" name="gender" id="female">
+                <label for="female">Female</label><br>
+                <input type="radio" name="gender" id="other">
+                <label for="other">Other</label><br><br>
+
+                <label for="marksheet">Enter Your SSC Marksheet:</label>
+                <input type="file" accept="application/pdf"/><br><br>
+
+                <button>Submit File</button>
+            </form>
+        </div>
+    </body>
+</html>
